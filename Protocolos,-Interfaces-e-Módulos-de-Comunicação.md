@@ -22,8 +22,6 @@ https://pt.wikipedia.org/wiki/MQTT#:~:text=MQTT%2C%20sigla%20de%20MQ%20Telemetry
 
 https://www.gta.ufrj.br/ensino/eel878/redes1-2019-1/vf/mqtt/
 
-https://medium.com/tht-things-hackers-team/entendendo-o-protocolo-firmata-512ae93f0b53
-
 https://mosquitto.org
 
 https://kb.elipse.com.br/aplicacao-exemplo-driver-mqtt-em-comunicacao-com-broker-mosquitto-mqtt/
