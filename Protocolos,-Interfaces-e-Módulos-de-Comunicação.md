@@ -16,6 +16,11 @@ O Mosquitto é um serviço que basicamente recebe todas as mensagens enviadas pe
 
 A IDE de código aberto e utilizada no Arduino está disponível em todas plataformas, entre elas, macOS, Windows e Linux. Suas funções internas são escritas em C ou C++. Através desta IDE, o trabalho é facilitado uma vez que pode-se utilizar qualquer placa Arduino.
 
+**MQTT Dash**
+
+Aplicativo gratuito para smartphone, compatível com Andoid e IOS, utilizado para criação do Dashboard e visualização/manipulação dos tópicos enviados com a utilização do protocolo MQTT.
+
+
 **REFERENCIAS**
 
 https://pt.wikipedia.org/wiki/MQTT#:~:text=MQTT%2C%20sigla%20de%20MQ%20Telemetry,Subscritor%2C%20extremamente%20simples%20e%20leve.
