@@ -1,1 +1,1 @@
-Welcome to the SensorGasInteligente wiki!
+Projeto destinado a implementação de um sensor de gás inteligente, no qual é capaz de detectar um volume superior ao normal de gases. Utilizamos o microcontrolador NodeMcu ESP8266 e a comunicação com a internet com o protocolo MQTT.
