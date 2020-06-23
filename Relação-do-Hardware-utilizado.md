@@ -49,4 +49,4 @@ Utilizado como indicador visual do projeto, se trata de um pino de LED comum (Fi
 
 Responsáveis por interligar, seja através ou não, da protoboard, os cabos jumper são fios feitos de cobre com pinos de conexão em suas pontas, eles estão disponíveis nas composições: macho/macho, macho/fêmea e fêmea/fêmea, no projeto foram utilizados apenas cabos macho/macho (Figura 7) e macho/fêmea (Figura 6)
 
-<img src="https://github.com/Victor-182/SensorGasInteligente/blob/master/Images/CabosHardware.png" alt="NodeMcu ESP8266" />
+<img src="https://github.com/Victor-182/SensorGasInteligente/blob/master/Images/unknown.png" alt="NodeMcu ESP8266" />
